@@ -18,7 +18,7 @@ To integrate with the DHIS2 system, we also have a [Climate App](https://dhis2.o
 ## Motivation, strategy and plans
 - Please consult the [motivations for CHAP](motivations) to better understand the motivations, ambitions and current features of CHAP.
 - For an even broader viewpoint, please consult the description of the [DHIS2 for Climate & Health](https://dhis2.org/climate/) project for strengthening climate-resilient health systems.
-- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/sandvelab/projects/2/views/1) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our [announcements newsletter](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates).
+- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/dhis2-chap/projects/3) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our [announcements newsletter](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates).
 - If you are into academic research, we also share openly several more or less developed [manuscript ideas](manuscripts) that we invite you to join.
 
 ## Support
