@@ -6,7 +6,7 @@ Please get an overview and find the information of your interest below, or jump 
 
 CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/english/about/index.html) network, but is organised as a collaborative project where we invite contributions by everyone interested in joint development of data processing, machine learning and software to advance the field of climate and health analytics.
 
-## Contribute!
+## Please contribute!
 We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. Please [send us an email](mailto:chap@dhis2.org) if you are interested, or consult the multitude of open resources connected to the project below.
 
 ## CHAP codebase and documentation
