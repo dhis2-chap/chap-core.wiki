@@ -10,7 +10,7 @@ CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/e
 We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. Please [send us an email](mailto:chap@dhis2.org) if you are interested, or consult the multitude of open resources connected to the project below.
 
 ## CHAP codebase and documentation
-Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core), or even better its [documentation](https://dhis2.github.io/chap-core/) of how to install and use CHAP. 
+Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core), or even better its [documentation](https://dhis2-chap.github.io/chap-core/) of how to install and use CHAP. 
 
 ## Connecting with DHIS2
 To integrate with the DHIS2 system, we also have a [Climate App](https://dhis2.org/climate/climate-data-app/) and a [Predictions App](https://github.com/dhis2/prediction-app), as well as a [DevOps guide](DevOps) to CHAP integration with DHIS2. 
