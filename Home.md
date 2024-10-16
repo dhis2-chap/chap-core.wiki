@@ -2,8 +2,6 @@
 
 CHAP (Climate Health Analytics Platform) is a collaborative and open platform for harmonizing climate and health data, as well as importing, training, tuning, assessing, and sharing predictive models for climate-informed disease forecasting. It includes streamlined integration with the [DHIS2](https://dhis2.org/) system for accessing health data and disseminating forecasts, but is also fully functional as a stand-alone platform. The project started March 2024, supported by a potentially 8-year [Wellcome grant](https://dhis2.org/wellcome-grant-climate-health/).
 
-You can get an overview of CHAP and browse the general information below, or jump straight to our portals with relevant information specifically for [funders](funders), [software/model developers](developers), [country implementers](implementers).
-
 CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/english/about/index.html) network, but is organised as a collaborative project where we invite contributions by everyone interested in joint development of data processing, machine learning and software to advance the field of climate and health analytics.
 
 ## Please join us!
