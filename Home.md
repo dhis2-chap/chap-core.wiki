@@ -11,7 +11,7 @@ We strive to make all parts of the project development open and transparent, so 
 Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core) and the [CHAP documentation](https://dhis2-chap.github.io/chap-core/) for guidance on how to install and use CHAP. 
 
 ## Connecting with DHIS2
-To integrate CHAP with the DHIS2 system, we have developed the [DHIS2 Climate App](https://dhis2.org/climate/climate-data-app/) and the [DHIS2 Prediction App](https://github.com/dhis2/prediction-app), as well as a [DevOps guide](DevOps) to CHAP integration with DHIS2. 
+To integrate CHAP with the DHIS2 system, we have developed the [DHIS2 Climate App](https://dhis2.org/climate/climate-data-app/) and the [DHIS2 Prediction App](https://github.com/dhis2/prediction-app). [Learn how to interact with CHAP Core using the Prediction App.](https://dhis2-chap.github.io/chap-core/prediction-app/prediction-app.html)
 
 ## Motivation, strategy and plans
 - Please consult the [motivations for CHAP](motivations) to better understand the motivations, ambitions and current features of CHAP.
