@@ -8,7 +8,7 @@ A paper that presents the overall platform - its components, its capabilities, i
 _Stage: 2) committed on idea, manuscript not started_
  
 
-## Minimum information and standardized representations for climate-informed disease incidence prediction methods 
+## [Minimum information and standardized representations for climate-informed disease incidence prediction methods](Minimum_information_paper)
 (inspired by e.g. https://www.nature.com/articles/ng1201-365 and https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.02206/full)
  
 _Stage: 1) loose idea, not yet committed_
