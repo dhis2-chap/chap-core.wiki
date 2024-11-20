@@ -5,7 +5,13 @@ CHAP (Climate Health Analytics Platform) is a collaborative and open platform fo
 CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/english/about/index.html) network, but is organised as a collaborative project where we invite contributions by everyone interested in joint development of data processing, machine learning and software to advance the field of climate and health analytics.
 
 ## Please join us!
-We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. Please [send us an email](mailto:chap@dhis2.org) if you are interested, or consult the multitude of open resources connected to the project below.
+We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. 
+
+If you are interested in joining this effort, there are several options:
+
+- If you want to get updates and news about what is happening, please join our [CHAP email list](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates)
+- If you want to contribute with code development or model development, a good place to start is the [chap-core github repository](https://github.com/dhis2-chap/chap-core). Please read the documentation before reaching out to us with questions, and feel free to look into any of the open issues. Use the Githb issues system for inquiries. For developers interested in front-end development, the [chap dasboard repository](https://github.com/dhis2-chap/chap_dashboard) might be more relevant as a starting-point.
+- For any other inquires, please [send us an email](mailto:chap@dhis2.org), or consult the multitude of open resources connected to the project below.
 
 ## CHAP codebase and documentation
 Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core) and the [CHAP documentation](https://dhis2-chap.github.io/chap-core/) for guidance on how to install and use CHAP. 
