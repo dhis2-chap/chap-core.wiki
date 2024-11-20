@@ -11,7 +11,7 @@ If you are interested in joining this effort, there are several options:
 
 - If you mainly want to get updates and news about what is happening, please join our [CHAP email list](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates)
 - If you want to contribute with code development or model development, a good place to start is the [chap-core github repository](https://github.com/dhis2-chap/chap-core). Please read the documentation before reaching out to us with questions, and feel free to look into any of the open issues (TODOs). We are happy to take code contributions related to these. Use the Github issues system for inquiries. For developers interested in front-end development, the [chap dasboard repository](https://github.com/dhis2-chap/chap_dashboard) might be more relevant as a starting-point.
-- For any other inquires, please [send us an email](mailto:chap@dhis2.org), or consult the multitude of open resources connected to the project below.
+- For any other inquiries, please [send us an email](mailto:chap@dhis2.org), or consult the multitude of open resources connected to the project below.
 
 ## CHAP codebase and documentation
 Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core) and the [CHAP documentation](https://dhis2-chap.github.io/chap-core/) for guidance on how to install and use CHAP. 
