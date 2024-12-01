@@ -4,6 +4,9 @@ CHAP (Climate Health Analytics Platform) is a collaborative and open platform fo
 
 CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/english/about/index.html) network, but is organised as a collaborative project where we invite contributions by everyone interested in joint development of data processing, machine learning and software to advance the field of climate and health analytics.
 
+To get a full overview of the project as it stands in late November 2024, please have a look at our CHAP launch webinar:
+https://www.youtube.com/live/NQ37g8YbVyE
+
 ## Please join us!
 We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. 
 
