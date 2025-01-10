@@ -25,7 +25,7 @@ To integrate CHAP with the DHIS2 system, we have developed the [DHIS2 Climate Ap
 ## Motivation, strategy and plans
 - Please consult the [motivations for CHAP](motivations) to better understand the motivations, ambitions and current features of CHAP.
 - For an even broader viewpoint, please consult the description of the [DHIS2 for Climate & Health](https://dhis2.org/climate/) project for strengthening climate-resilient health systems.
-- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/dhis2-chap/projects/4) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our [CHAP email list](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates) for technical announcements, invitations to webinars, and other project updates.
+- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/dhis2-chap/projects/4) for the weeks ahead, our [roadmap ahead](roadmap_ahead) or join our [CHAP email list](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates) for technical announcements, invitations to webinars, and other project updates.
 - If you are interested in academic research related to CHAP, we also share openly several more or less developed [manuscript ideas](manuscripts) that we invite you to join.
 
 ## Support
