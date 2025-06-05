@@ -4,6 +4,23 @@ This guide is intended for implementors preparing to use CHAP - a solution for r
 
 Currently, population data can be interpolated automatically by the models, but this feature is planned for deprecation. Going forward, users should ensure population data is properly structured and imported to enable accurate and reliable model results.
 
+## Summary
+
+1. **Collect at the lowest org unit level**  
+   - DHIS2 can aggregate data upward, but not disaggregate downward.
+
+2. **Create a dedicated population data element**  
+   - Name it clearly, e.g., `Population`.
+   - Set aggregation type to: `Average (sum in org unit hierarchy)`  
+     This ensures:
+     - The same value appears across all periods.
+     - Compatibility with all period types.
+
+3. **Use a yearly dataset**  
+   - Add the population data element to a yearly dataset.
+   - Assign it to all relevant org units (typically all except facilities).
+   - Ensure data is imported or collected for each relevant org unit.
+
 ## Why Proper Population Configuration Matters
 
 - CHAP uses population as a **core covariate** in many of its models.
