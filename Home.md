@@ -7,7 +7,7 @@ CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/e
 To get a full overview of the project as it stood in November 2024, please have a look at our CHAP launch webinar:
 https://www.youtube.com/live/NQ37g8YbVyE
 
-The system is currently installed in national DHIS2 test servers in 9 pilot countries - for an overview of the current status, please contact us and we can provide link to updated demos and videos.
+The system is currently installed in national DHIS2 test servers in 9 pilot countries - for an overview of the current status, please contact us and we can provide link to updated demos and videos. A major new public release of status and functionality is planned for November 2025. 
 
 ## Please join us!
 We strive to make all parts of the project development open and transparent, so as to make it as easy as possible to join the CHAP community. 
