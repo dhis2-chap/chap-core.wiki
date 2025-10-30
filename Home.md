@@ -20,7 +20,7 @@ If you are interested in joining this effort, there are several options:
 - For any other inquiries, please [send us an email](mailto:chap@dhis2.org), or consult the multitude of open resources connected to the project below.
 
 ## CHAP codebase and documentation
-Please consult the open-source [CHAP codebase](https://github.com/dhis2/chap-core) and the [CHAP documentation](https://dhis2-chap.github.io/chap-core/) for guidance on how to install and use CHAP. 
+The Chap platform inclues several code repositories, that are all open source and continually updated. The core system codebase is called [Chap-core](https://github.com/dhis2-chap/chap-core), which is accompanies by several codebases with tutorials and supporting functionality in the [dhis2-chap repository](https://github.com/dhis2-chap). Several forecasting models have been integrated into the platform, which are to be available in the [chap-models repository](https://github.com/chap-models). Please consult the [CHAP documentation](https://dhis2-chap.github.io/chap-core/) for guidance on how to install and use CHAP. 
 
 ## Connecting with DHIS2
 To integrate CHAP with the DHIS2 system, we have developed the [DHIS2 Climate App](https://dhis2.org/climate/climate-data-app/) and the [DHIS2 Modeling App](https://github.com/dhis2-chap/chap-frontend-monorepo). <br/><br/> [Learn how to interact with CHAP Core using the Modeling App.](https://dhis2-chap.github.io/chap-core/modeling-app/running-chap-on-server.html)
